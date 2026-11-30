@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="2">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="3">
   <diagram name="Page-1" id="K7M_vuhDJTCmWrs3S6yB">
     <mxGraphModel dx="1426" dy="743" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
@@ -247,6 +247,88 @@
         </mxCell>
         <mxCell id="JA9ZjHIIV7naIb6fMaPW-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeWidth=3;" value="New component" vertex="1">
           <mxGeometry height="40" width="120" x="1260" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="G4XyLKgn3PuOX3mZl4Yv" name="Page-3">
+    <mxGraphModel dx="1724" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-1" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="stnascforms&lt;div&gt;Azure Storage Account&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="65" x="440" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="azure storage account" vertex="1">
+          <mxGeometry height="40" width="150" x="70" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-3" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/security/Key_Vaults.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.855,0.145,0],[0.865,0.845,0],[0.135,0.845,0],[0.148,0.143,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Azure Key Vault" vertex="1">
+          <mxGeometry height="68" width="68" x="310" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Virus API" vertex="1">
+          <mxGeometry height="68" width="68" x="720" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Enterprise Mail-Merge API" vertex="1">
+          <mxGeometry height="68" width="68" x="880" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-6" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/power_platform/Dataverse.svg;points=[[0.424,0,0],[0.583,1,0],[0,0.591,0],[1,0.407,0],[0.907,0.056,0],[0.837,0.876,0],[0.085,0.938,0],[0.165,0.121,0]];labelPerimeter=1;" value="NASC Forms" vertex="1">
+          <mxGeometry height="52.400000000000006" width="68" x="420" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-8" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-5" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-6" value="Get Mail-merge&amp;nbsp;&lt;div&gt;mapping &amp;amp; template file&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0629" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="470" />
+              <mxPoint x="570" y="480" />
+              <mxPoint x="460" y="400" />
+            </Array>
+            <mxPoint x="660" y="310" as="sourcePoint" />
+            <mxPoint x="710" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-9" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/power_platform/PowerAutomate.svg;points=[[0.5,0,0],[0.5,1,0],[0.302,0.5,0],[1,0.5,0],[0.662,0.007,0],[0.662,0.993,0],[0.015,0.99,0],[0.015,0.01,0]];labelPerimeter=1;" value="NASC Flows" vertex="1">
+          <mxGeometry height="53.839999999999996" width="68" x="540" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-10" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-9" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-3" value="Get Details">
+          <mxGeometry height="50" relative="1" width="50" x="0.0743" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="200" />
+              <mxPoint x="470" y="194" />
+            </Array>
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="850" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-11" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-4" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-1" value="Get file">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1212" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="140" />
+            </Array>
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="850" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-12" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-5" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-1" value="Get file">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6647" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="170" />
+              <mxPoint x="700" y="40" />
+            </Array>
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="850" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-13" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/power_platform/PowerPages.svg;points=[[0.5,0,0],[0.5,1,0],[0.114,0.5,0],[0.889,0.5,0],[0.865,0.263,0],[0.99,0.645,0],[0.143,0.745,0],[0.023,0.343,0]];labelPerimeter=1;" value="NASC portal" vertex="1">
+          <mxGeometry height="68" width="68" x="210" y="282.20000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-14" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-13" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-1" value="Upload files">
+          <mxGeometry height="50" relative="1" width="50" x="0.177" as="geometry">
+            <Array as="points">
+              <mxPoint x="244" y="176" />
+              <mxPoint x="350" y="70" />
+            </Array>
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="850" y="360" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
