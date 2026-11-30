@@ -260,23 +260,22 @@
           <mxGeometry height="52" width="65" x="440" y="50" as="geometry" />
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-3" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/security/Key_Vaults.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.855,0.145,0],[0.865,0.845,0],[0.135,0.845,0],[0.148,0.143,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Azure Key Vault" vertex="1">
-          <mxGeometry height="68" width="68" x="310" y="160" as="geometry" />
+          <mxGeometry height="68" width="68" x="340" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="7niStQ_WpT7ST7mdSPQu-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Virus API" vertex="1">
-          <mxGeometry height="68" width="68" x="720" y="238" as="geometry" />
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Virus API&lt;div&gt;(cloudmersive)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="68" x="720" y="50" as="geometry" />
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Enterprise Mail-Merge API" vertex="1">
-          <mxGeometry height="68" width="68" x="880" y="330" as="geometry" />
+          <mxGeometry height="68" width="68" x="910" y="160" as="geometry" />
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-6" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/power_platform/Dataverse.svg;points=[[0.424,0,0],[0.583,1,0],[0,0.591,0],[1,0.407,0],[0.907,0.056,0],[0.837,0.876,0],[0.085,0.938,0],[0.165,0.121,0]];labelPerimeter=1;" value="NASC Forms" vertex="1">
           <mxGeometry height="52.400000000000006" width="68" x="420" y="290" as="geometry" />
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-8" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-5" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-6" value="Get Mail-merge&amp;nbsp;&lt;div&gt;mapping &amp;amp; template file&lt;/div&gt;">
-          <mxGeometry height="50" relative="1" width="50" x="-0.0629" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0437" as="geometry">
             <Array as="points">
               <mxPoint x="810" y="440" />
-              <mxPoint x="710" y="470" />
-              <mxPoint x="570" y="480" />
+              <mxPoint x="570" y="450" />
               <mxPoint x="460" y="400" />
             </Array>
             <mxPoint x="660" y="310" as="sourcePoint" />
@@ -284,7 +283,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-9" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/power_platform/PowerAutomate.svg;points=[[0.5,0,0],[0.5,1,0],[0.302,0.5,0],[1,0.5,0],[0.662,0.007,0],[0.662,0.993,0],[0.015,0.99,0],[0.015,0.01,0]];labelPerimeter=1;" value="NASC Flows" vertex="1">
-          <mxGeometry height="53.839999999999996" width="68" x="540" y="238" as="geometry" />
+          <mxGeometry height="53.839999999999996" width="68" x="620" y="288.56" as="geometry" />
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-10" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-9" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-3" value="Get Details">
           <mxGeometry height="50" relative="1" width="50" x="0.0743" as="geometry">
@@ -297,11 +296,11 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-11" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-4" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-1" value="Get file">
-          <mxGeometry height="50" relative="1" width="50" x="-0.1212" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6762" as="geometry">
             <Array as="points">
-              <mxPoint x="760" y="90" />
+              <mxPoint x="600" y="60" />
             </Array>
-            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="650" y="130" as="sourcePoint" />
             <mxPoint x="850" y="360" as="targetPoint" />
           </mxGeometry>
         </mxCell>
@@ -319,18 +318,20 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-15" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-9" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-4" value="Call with Bearer token">
-          <mxGeometry height="50" relative="1" width="50" x="-0.6828" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.1795" as="geometry">
+            <mxPoint x="1" as="offset" />
             <Array as="points">
-              <mxPoint x="670" y="200" />
+              <mxPoint x="790" y="220" />
             </Array>
             <mxPoint x="480" y="270" as="sourcePoint" />
             <mxPoint x="530" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-16" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-9" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-5" value="Call with Bearer token">
-          <mxGeometry height="50" relative="1" width="50" x="-0.6828" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.052" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="640" y="400" />
+              <mxPoint x="840" y="300" />
             </Array>
             <mxPoint x="660" y="262" as="sourcePoint" />
             <mxPoint x="780" y="270" as="targetPoint" />
@@ -349,6 +350,12 @@
             </Array>
             <mxPoint x="620" y="160" as="sourcePoint" />
             <mxPoint x="570" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MJQdvj7eiahjNNWs2H2F-1" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-6" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=0;" target="7niStQ_WpT7ST7mdSPQu-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="850" y="360" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
