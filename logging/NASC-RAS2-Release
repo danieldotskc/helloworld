@@ -259,9 +259,6 @@
         <mxCell id="7niStQ_WpT7ST7mdSPQu-1" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="stnascforms&lt;div&gt;Azure Storage Account&lt;/div&gt;" vertex="1">
           <mxGeometry height="52" width="65" x="440" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="7niStQ_WpT7ST7mdSPQu-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="azure storage account" vertex="1">
-          <mxGeometry height="40" width="150" x="70" y="30" as="geometry" />
-        </mxCell>
         <mxCell id="7niStQ_WpT7ST7mdSPQu-3" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/security/Key_Vaults.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.855,0.145,0],[0.865,0.845,0],[0.135,0.845,0],[0.148,0.143,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="Azure Key Vault" vertex="1">
           <mxGeometry height="68" width="68" x="310" y="160" as="geometry" />
         </mxCell>
@@ -336,6 +333,12 @@
             </Array>
             <mxPoint x="660" y="262" as="sourcePoint" />
             <mxPoint x="780" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-18" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-13" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="270" as="sourcePoint" />
+            <mxPoint x="530" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
