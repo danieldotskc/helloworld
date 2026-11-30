@@ -341,6 +341,15 @@
             <mxPoint x="530" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="7niStQ_WpT7ST7mdSPQu-19" edge="1" parent="1" source="7niStQ_WpT7ST7mdSPQu-9" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7niStQ_WpT7ST7mdSPQu-1" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1468" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="160" />
+            </Array>
+            <mxPoint x="620" y="160" as="sourcePoint" />
+            <mxPoint x="570" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
